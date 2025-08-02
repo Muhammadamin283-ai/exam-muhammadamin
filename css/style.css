@@ -1,0 +1,506 @@
+/* ===== Global Reset ===== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background-color: #ffffff;
+  color: #000;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 700px;
+  display: block;
+}
+.rolos {
+  width: 270px;
+  height: 50px;
+
+  opacity: 1;
+  top: 213px;
+  left: 20px;
+}
+.bmw {
+  width: 270px;
+  height: 50px;
+  padding-top: 20px;
+  top: 213px;
+  left: 20px;
+  opacity: 1;
+  font-family: Open Sans;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #bb2339;
+}
+.uion {
+  padding-top: 900px;
+  width: 76;
+  height: 33;
+  top: 293px;
+  left: 117px;
+
+  opacity: 1;
+}
+
+/* ===== Header ===== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px;
+  background: #bb2339;
+}
+
+nav ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.login-btn {
+  color: #ffffff;
+  padding: 15px 30px;
+  background: #bb2339;
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  border-radius: 30px;
+  background-color: #000000;
+}
+
+/* ===== Hero Section ===== */
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 100px;
+  background: #bb2339;
+}
+
+.hero-text {
+  max-width: 700px;
+}
+
+.subheading {
+  color: #bb2339;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.hero-text h1 {
+  font-size: 70px;
+  margin: 20px 0;
+}
+
+.desc {
+  margin-bottom: 30px;
+  color: #000000;
+}
+
+.btn {
+  padding: 15px 30px;
+  background: #bb2339;
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  border-radius: 30px;
+  background-color: #000000;
+}
+
+/* ===== Popular Dishes ===== */
+.popular-dishes {
+  text-align: center;
+  padding: 80px 20px;
+}
+.popular-dishes h2 {
+  font-size: 40px;
+  margin-bottom: 20px;
+  color: #bb2339;
+  padding-right: 800px;
+}
+
+.dish-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.dish-item img {
+  width: 270px;
+  height: 183px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* ===== Menu Section ===== */
+.menu-section {
+  padding: 80px 20px;
+  background-color: #f8f8f8;
+}
+.Barbecue {
+  padding-left: 560px;
+  padding-top: 20px;
+  padding-bottom: 50px;
+}
+
+.Barbecue h1 {
+  font-size: 40px;
+  padding-bottom: 10px;
+  padding-left: 60px;
+}
+.Barbecue h2 {
+  font-size: 40px;
+  padding-bottom: 10px;
+  padding-right: 400px;
+}
+.menu-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.filter-buttons {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.filter-buttons button {
+  padding: 10px 40px;
+  border: 1px solid #bb2339;
+  background: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.filter-buttons .active,
+.filter-buttons button:hover {
+  background-color: #c0392b;
+  color: #fff;
+  border-color: #c0392b;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-top: 40px;
+}
+
+.menu-item img {
+  width: 270px;
+  height: 183px;
+  top: 20px;
+  left: 20px;
+  opacity: 1;
+}
+.yuim {
+  font-size: 50px;
+  color: #bb2339;
+  padding-right: 290px;
+}
+
+/* ===== Testimonials ===== */
+.container {
+  padding: 60px 20px;
+}
+
+.testimonials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 50px;
+  justify-content: center;
+}
+
+.testimonial {
+  max-width: 300px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+
+/* ===== News Section ===== */
+.mars {
+  text-align: center;
+  margin-top: 100px;
+  color: #888;
+}
+
+.uran {
+  text-align: center;
+  color: #bb2339;
+  margin-top: 10px;
+}
+
+.tuya {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.tellus {
+  padding: 15px 30px;
+  border: 1px solid #ff0000;
+  background: #fff;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* ===== Video Section ===== */
+.rasmoi {
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.yuio {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* ===== Gallery Section ===== */
+.gallery-section {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 40px;
+  padding: 80px 20px;
+  padding-bottom: 300px;
+}
+
+.gallery-text {
+  flex: 1;
+  min-width: 100px;
+}
+
+.gallery-title {
+  font-size: 50px;
+  margin: 20px 0;
+}
+
+.gallery-desc {
+  color: #666;
+  margin-bottom: 20px;
+  font-size: 35px;
+  padding-bottom: 20px;
+}
+.dish {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.dish img {
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.gallery-btn {
+  padding: 15px 30px;
+  border: 1px solid #ff0000;
+  border-radius: 25px;
+  text-decoration: none;
+  color: #000;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.gallery-btn:hover {
+  background-color: #ff0000;
+  color: white;
+}
+
+.gallery-images {
+  flex: 1;
+  min-width: 600px;
+  padding-top: 20px;
+}
+
+.gallery-images img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* foter qismi boshlandi */
+.footer-section {
+  background-color: #bb2339;
+  color: #000000;
+  font-family: sans-serif;
+  padding-top: 40px;
+}
+
+.newsletter-box {
+  background-color: #bb2339;
+  text-align: center;
+  padding: 40px 20px;
+  border-radius: 15px;
+  width: 60%;
+  margin: 0 auto;
+  margin-bottom: 40px;
+  margin-top: -150px;
+}
+
+.newsletter-box h4 {
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.newsletter-box h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.newsletter-box p {
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.newsletter-form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.newsletter-form input {
+  padding: 10px 20px;
+  border-radius: 25px;
+  border: none;
+  outline: none;
+  width: 250px;
+}
+
+.newsletter-form button {
+  padding: 10px 20px;
+  border-radius: 25px;
+  border: none;
+  background: white;
+  color: #b82028;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.newsletter-form button:hover {
+  background-color: #f8dcdc;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.footer-column {
+  flex: 1;
+  min-width: 200px;
+  margin: 10px;
+}
+
+.footer-column h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.footer-column p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.logo {
+  padding-bottom: 20px;
+  padding-left: 130px;
+  width: 200px;
+}
+
+.copyright {
+  margin-top: 30px;
+  font-size: 10px;
+  opacity: 0.8;
+}
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  nav ul li {
+    display: none;
+  }
+
+  nav ul li .login-btn {
+    display: inline-block;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* Dish-item lar markazda ustma-ust tursin */
+  .dish-grid,
+  .menu-grid {
+    grid-template-columns: 1fr !important;
+    gap: 20px;
+    padding: 0 10px;
+  }
+
+  .dish-item,
+  .menu-item {
+    text-align: center;
+  }
+
+  /* Matnlar ham markazda bo‘lsin */
+  .bmw,
+  .rolos,
+  .doldor {
+    text-align: center;
+    font-size: 16px;
+  }
+
+  /* Buttonlar markazda joylashsin */
+  .gallery-btn {
+    display: inline-block;
+    margin: 10px auto;
+  }
+
+  /* Navbar ustun holatga o‘tadi */
+  nav ul {
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .hero-img img {
+    width: 100%;
+    height: auto;
+  }
+}
